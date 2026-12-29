@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>环汀 H01 · 台灯选样</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#272c29;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+button,input{color:inherit;font:inherit;cursor:pointer;accent-color:#285547}button{border:none;background:none;padding:0;white-space:nowrap}button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid #ca702e;outline-offset:3px}
+:root{--ink:#234b40;--muted:#62685f;--line:#dadbd1}
+header,.brand,.line,.control,.switch,.total,.options,.pack,.kelvin,.foot,.corner,.actions,.step{display:flex;align-items:center}
+header,.line,.control,.total,.pack,.foot,.corner,.actions{justify-content:space-between}
+header{height:72px;padding:0 4.2vw;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.07em}.brand{gap:13px}.brand b{font-size:17px;letter-spacing:.18em;font-weight:600}.brand svg{width:40px}
+header .bar{height:13px;width:1px;background:#c0c3b9;margin:0 7px}.mono{font:12px ui-monospace,monospace;letter-spacing:.06em}.small{font-size:13px;color:var(--muted)}
+header button{padding:7px 0;border-bottom:1px solid #8c9388}header button:hover{color:#af5829}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(344px,32.5vw,508px);min-height:max(690px,calc(100svh - 118px))}
+.stage{position:relative;isolation:isolate;overflow:hidden;min-width:0;color:#313e37;background:radial-gradient(ellipse at 30% 50%,#f4eddb86,transparent 62%),linear-gradient(172deg,#d1cabb 0%,#e0dacd 40%,#ede6d7 65%,#d7cfbf 100%);transition:color .4s}
+.stage.night{color:#eee1c3;background:radial-gradient(ellipse at 50% 53%,#4b443c85,transparent 67%),linear-gradient(172deg,#121c21,#2f3232 62%,#191d20)}
+.stage:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.35;background:linear-gradient(113deg,#e6daba00 11%,#fffdf233 11.4%,#fffdf240 24%,#ffffff00 24.5%,#ffffff00 32%,#fffdf229 32.5%,#fffdf233 55%,#fff9ea00 56%)}
+canvas,#labels{position:absolute;inset:0;width:100%;height:100%}#lamp{touch-action:none;cursor:grab;outline-offset:-5px}#lamp:active{cursor:grabbing}#labels{pointer-events:none;user-select:none}
+.corner,.foot{position:absolute;left:4.9%;right:4.9%;pointer-events:none;gap:8px}.corner{top:4.4%;align-items:flex-start}.foot{bottom:4.8%}
+.corner button,.foot button,.step{pointer-events:auto}.eyebrow{letter-spacing:.16em;font-size:11px}.corner strong{display:block;font-family:"Songti SC",serif;font-size:21px;margin:6px 0;font-weight:600;letter-spacing:.1em}
+.switch{background:#fffcf3bf;border:1px solid #ffffff80;backdrop-filter:blur(12px);border-radius:50px;gap:2px;padding:4px;color:#49524a}.switch button{padding:8px 15px;border-radius:45px;font-size:13px}
+.switch button[aria-pressed=true]{background:#294639;color:#fffced}.switch button:hover:not([aria-pressed=true]){background:#ffffff9c}
+.step{position:absolute;right:4.9%;bottom:16%;flex-direction:column;border-radius:24px;background:#fffaf0c4;color:#3c4238;backdrop-filter:blur(9px)}
+.step button{width:41px;height:42px;font-size:18px;border-radius:50%;display:grid;place-items:center}.step button:hover{background:#fff9e9}.step button[aria-pressed=true]{color:#faf7e8;background:var(--ink)}
+.step i{display:block;height:1px;width:17px;background:#2c493329}.step svg{width:21px}
+.foot .mono{font-size:11px}#guide{position:absolute;bottom:12.7%;left:0;right:0;text-align:center;pointer-events:none;font-size:12px;letter-spacing:.07em;opacity:.82}
+#focusText{position:absolute;bottom:12%;left:13%;right:13%;text-align:center;font-size:13px;pointer-events:none}
+#panels{position:absolute;inset:0;pointer-events:none}.marker{position:absolute;font-size:12px;padding:7px 11px;background:#fcf9f0ed;box-shadow:0 2px 8px #22120012;color:#364639;pointer-events:auto;border:1px solid #90705355;border-radius:5px;transform:translate(-50%,-50%)}
+.marker[aria-pressed=true],.marker:hover{background:var(--ink);color:#fff8dc}.marker span{font-family:ui-monospace,monospace;font-size:11px;margin-right:7px}
+aside{padding:clamp(24px,3vw,48px);display:flex;flex-direction:column;justify-content:center;gap:clamp(17px,2.35vh,32px)}
+h1{font-size:clamp(44px,4.2vw,65px);font-weight:600;margin:6px 0 9px;letter-spacing:.04em;font-family:"Songti SC","STSong",serif}
+h1 em{font-size:17px;font-family:ui-monospace,monospace;font-style:normal;font-weight:400;letter-spacing:.05em}
+p{font-size:13px;color:var(--muted);line-height:1.65;margin:0}h2{margin:0;font-size:15px;font-weight:600;letter-spacing:.035em}
+section.block{border-top:1px solid var(--line);padding-top:20px}.line{gap:10px}.line output{font-size:14px;font-variant-numeric:tabular-nums}
+.options{gap:22px;margin-top:14px}.options button{display:grid;place-items:center;gap:9px;color:#5c6059;font-size:12px}
+.options button i{background:var(--c);border-radius:50%;width:39px;height:39px;box-shadow:inset 0 0 0 1px #0000000d;display:block;border:4px solid #faf9f5}
+.options button[aria-pressed=true] i{outline:1.6px solid #2f4038}.options button[aria-pressed=true]{font-weight:600;color:#1f4238}.options button:hover i{transform:scale(1.08)}
+.kelvin{gap:6px;margin:14px 0 18px}.kelvin button{font-size:13px;padding:10px 0;flex:auto;border:1px solid var(--line);border-radius:7px;display:flex;align-items:center;justify-content:center;gap:5px}
+.kelvin button i{width:12px;height:12px;box-shadow:inset 0 0 0 1px #946a3033;border-radius:100%;display:block}
+.kelvin button[aria-pressed=true],.kelvin button:hover{border-color:#466450;background:#f2f3eb}.control{margin:12px 0 8px;font-size:13px}
+#level{margin:4px 0;width:100%}#power{display:flex;align-items:center;gap:6px;font-size:12px}#power i{height:19px;width:34px;background:#98998d;border-radius:20px;display:block;position:relative}
+#power i:after{content:"";width:13px;height:13px;border-radius:50%;position:absolute;left:3px;top:3px;background:white;transition:transform .18s}
+#power[aria-pressed=true] i{background:var(--ink)}#power[aria-pressed=true] i:after{transform:translateX(15px)}
+.pack{cursor:pointer;font-size:14px}.pack input{width:17px;height:17px;margin:0 8px 0 0}.pack span:first-of-type{display:flex;align-items:center;font-weight:500}
+.total{align-items:baseline;margin-bottom:12px}.total b{font:500 30px/1.2 Georgia,serif;letter-spacing:.01em}#save{display:block;border-radius:7px;background:var(--ink);color:#fffef6;padding:14px 18px;width:100%;font-size:15px;text-align:left}#save:hover{background:#366854}#save span{float:right}
+.note{font-size:12px;color:#6a6e65;margin-top:9px}.actions{min-height:46px;padding:7px 4.2vw;font-size:12px;gap:12px;border-top:1px solid var(--line);color:var(--muted)}
+@media(max-width:1000px){aside{padding:24px;gap:18px}.step{right:3%;bottom:13%}.switch button{padding:7px 13px}.foot .mono{font-size:10px}.corner,.foot{left:4%;right:4%}#focusText{font-size:12px}}
+@media(max-width:820px){main{display:block;min-height:0}.stage{height:clamp(465px,65svh,678px)}aside{padding:28px 6%;gap:20px}header{height:59px}.bar,.brand>.small{display:none}.options{gap:32px}.step{bottom:15%}.step button{width:35px;height:37px;font-size:16px}.corner{top:18px}.foot{bottom:17px}.marker{font-size:11px;padding:6px}.marker span{font-size:10px;margin-right:4px}.actions{flex-wrap:wrap;font-size:11px}.foot .mono{font-size:10px}.corner strong{font-size:18px}.stage.exp #guide{display:none}#focusText{bottom:13%;left:4%;right:4%;font-size:12px}.switch button{font-size:12px;padding:6px 11px}h1{font-size:42px}}
+@media(max-width:399px){.brand{gap:6px}.foot .mono{letter-spacing:0}.corner .eyebrow{font-size:10px}.brand svg{width:33px}.stage{height:clamp(424px,60svh,512px)}.step{right:3.5%}.step button{width:32px;height:34px}#guide{font-size:11px}.corner strong{font-size:16px}.switch button{padding:6px 9px}.marker{font-size:10px;padding:5px 4px}.foot .mono{font-size:9px}}
+.stage.night:before{opacity:.11}aside{gap:clamp(15px,2.05vh,28px)}#guide,#focusText{bottom:6.4%;left:0;right:0}
+@media(min-width:821px) and (max-width:1060px){#guide{display:none}#focusText{left:5%;right:auto;bottom:12.5%;font-size:11px;background:#fffae3ed;border-radius:3px;padding:5px 8px;color:#233a2c}}
+.touch{display:none}
+@media(max-width:820px){
+ .stage{--dock:60px;--key:clamp(37px,11.7vw,45px);margin-bottom:var(--dock);overflow:visible}
+ .stage:after{content:"";position:absolute;left:0;top:100%;height:var(--dock);width:100%;background:#efede4;box-shadow:inset 0 -1px #263c3228;z-index:-1}
+ .step{top:calc(100% + 8px);right:3.5%;bottom:auto;flex-direction:row;background:#fffef8;box-shadow:0 1px 3px #1b36261a;backdrop-filter:none}
+ .step button{width:var(--key);height:44px;border-radius:22px;font-size:19px}
+ .step i{width:1px;height:16px}
+ #guide,#focusText{top:calc(100% + var(--dock) / 2);left:4%;right:calc(6% + 4 * var(--key) + 3px);bottom:auto;transform:translateY(-50%);text-align:left;line-height:1.42;font-size:clamp(11px,3.23vw,14px);color:#1e4134;letter-spacing:0}
+ #guide span:first-child{display:none}
+ .touch{display:inline}
+ .marker{min-height:31px}
+ .marker:before{position:absolute;inset:-4px 0;content:""}
+}
+@media(min-width:821px){.stage.exp .step{right:2.4%}}
+@media(max-height:930px) and (min-width:1100px){aside{padding-top:25px;padding-bottom:25px}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 42 34" stroke="#234b40" stroke-width="2.1" fill="none"><path d="M1 22a20 20 0 0 1 40 0H1ZM8 27H34M15 32H27"/><path d="M11 22a10 20 0 0 1 20 0M21 2V22"/></svg><b>汀岸造物</b><span class="bar"></span><span class="small">灯具选样册　/　01</span></div><button id="reset">↺　全部还原</button></header>
+<main><div class="stage" id="stage">
+<canvas id="desk"></canvas><canvas id="lamp" tabindex="0" aria-label="三维台灯，拖动或按方向键旋转，加减号缩放，Home 复位"></canvas>
+<svg id="labels" aria-hidden="true"></svg><div id="panels"></div>
+<div class="corner"><div><span class="eyebrow">TABLE LAMP　01</span><strong id="displayName">松墨</strong></div><div class="switch"><button id="daylight" aria-pressed="true">日间</button><button id="night">夜间</button></div></div>
+<div class="step">
+<button id="rotate" title="自动转动" aria-label="自动转动"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 8 4 2-1 4M20 16l-4-2 1-4M8 10c-10-6 8-10 13-2M16 14C26 20 8 24 3 16" /></svg></button><i></i>
+<button id="plus" aria-label="放大">＋</button><i></i><button id="minus" aria-label="缩小">−</button><i></i><button id="home" title="视角复位" aria-label="视角复位">◎</button>
+</div><div id="guide"><span>拖动旋转　·　滚轮缩放</span><span class="touch">拖动旋转 · 点击缩放</span></div><div id="focusText" hidden></div>
+<div class="foot"><div class="switch"><button id="normal" aria-pressed="true">整灯</button><button id="measure">尺寸</button><button id="explode">拆解</button></div><span class="mono" id="view"></span></div>
+</div>
+<aside>
+<div><div class="eyebrow">可调光桌灯　·　H SERIES</div><h1>环汀 <em>H01</em></h1><p>黄铜弯管托起一片弧面，柔光落在桌上。<br>罩径 296 mm　/　总高 388 mm　/　额定 8 W</p></div>
+<section class="block"><div class="line"><h2>灯身涂装</h2><output id="finishName"></output></div><div id="options" class="options"></div></section>
+<section class="block"><div class="line"><h2>光线</h2><button id="power" aria-pressed="true"><span id="lit">已开</span><i></i></button></div><div class="kelvin" id="kelvin"></div>
+<label class="control" for="level">亮度 <output id="pct"></output></label><input type="range" id="level" min="0" max="100" step="1" value="65"><div class="line small"><span id="lumens"></span><span>光效示意</span></div>
+</section>
+<section class="block"><label class="pack"><span><input type="checkbox" id="option">加配软木桌垫</span><span>＋ ¥48</span></label></section>
+<section class="block"><div class="total"><span class="small" id="sku"></span><b id="amount"></b></div><button id="save">保存配置清单<span>↓</span></button><div class="note" role="status" id="status">样品参考价，保存到本机，不产生订单。</div></section>
+</aside></main>
+<footer class="actions"><span id="engine"></span><span>方向键转动　·　＋ / − 缩放　·　Home 恢复视角</span></footer>
+<script type="application/json" id="config">{
+ "code":"H01",
+ "name":"环汀",
+ "baseRadius":95,
+ "shadeRadius":148,
+ "height":388,
+ "axis":24,
+ "stemX":-60,
+ "stemRadius":7,
+ "bendRadius":84,
+ "arcStart":195,
+ "baseTop":22,
+ "shadeLip":305,
+ "crownY":380,
+ "nominalW":8,
+ "nominalLm":510,
+ "finishes":[
+   {"id":"M","name":"松墨","color":"#28584d","baseCents":68000},
+   {"id":"T","name":"陶土","color":"#bb5338","baseCents":72800},
+   {"id":"S","name":"米砂","color":"#e1ceac","baseCents":76000}
+ ],
+ "kelvin":[2700,3500,5000],
+ "glow":["#ffb05b","#ffd794","#fff6df"],
+ "option":{"id":"P","name":"软木桌垫","cents":4800},
+ "parts":[
+   {"name":"压铸底盘","desc":"硅胶防滑足，黄铜调光轮","raise":0,"anchor":[66,16,36]},
+   {"name":"偏轴弯管","desc":"黄铜空心管，内走线","raise":38,"anchor":[-60,168,0]},
+   {"name":"发光模组","desc":"乳白扩散面，环形铝散热片","raise":88,"anchor":[89,295,18]},
+   {"name":"旋压灯罩","desc":"铝制外壳，内壁暖白漫反射","raise":156,"anchor":[-61,350,4]},
+   {"name":"锁紧顶钮","desc":"滚花黄铜，沿灯轴锁紧","raise":204,"anchor":[24,385,0]}
+ ]
+}</script>
+<script src="geometry.js"></script><script src="studio.js"></script><script src="ui.js"></script>
+</html>

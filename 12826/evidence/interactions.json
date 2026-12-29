@@ -1,0 +1,1238 @@
+[
+ {
+  "w": 375,
+  "sw": false,
+  "start": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [],
+   "dims": [],
+   "calls": 0
+  },
+  "dims": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     66.21357694116084,
+     166.02390353230683
+    ],
+    [
+     326.90445229779453,
+     166.02390353230683
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "clay": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥728",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     51.65920617410012,
+     154.91957195618363
+    ],
+    [
+     343.6329865735299,
+     154.91957195618363
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "off": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥776",
+   "lumens": "估算 0 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "0%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     51.65920617410012,
+     154.91957195618363
+    ],
+    [
+     343.6329865735299,
+     154.91957195618363
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "savedOff": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 0,
+    "wattsAtFull": 8,
+    "estimatedLumens": 0,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "before": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.9518692170186,
+     414.2930240065392
+    ],
+    [
+     150.8194454300206,
+     319.331261427245
+    ],
+    [
+     231.82468431390694,
+     208.7497683826012
+    ],
+    [
+     149.3764467470636,
+     141.05913687772318
+    ],
+    [
+     193.86713039950584,
+     85.91989567990501
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "turned": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-21°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.3559506915485,
+     417.0529394784821
+    ],
+    [
+     147.8497410553399,
+     317.152398286057
+    ],
+    [
+     234.04478819700026,
+     210.36724581492038
+    ],
+    [
+     145.7976528111413,
+     140.18167264695933
+    ],
+    [
+     194.44386186210374,
+     85.99428967459295
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedOn": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 65,
+    "wattsAtFull": 8,
+    "estimatedLumens": 332,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "full": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥808",
+   "lumens": "估算 510 lm",
+   "variant": "米砂　/　5000 K",
+   "level": "100%",
+   "tag": "H01-S-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.9518692170186,
+     414.2930240065392
+    ],
+    [
+     150.8194454300206,
+     319.331261427245
+    ],
+    [
+     231.82468431390694,
+     208.7497683826012
+    ],
+    [
+     149.3764467470636,
+     141.05913687772318
+    ],
+    [
+     193.86713039950584,
+     85.91989567990501
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedFull": {
+   "nm": "H01-S-P.json",
+   "values": {
+    "code": "H01-S-P",
+    "finish": "米砂",
+    "kelvin": 5000,
+    "brightness": 100,
+    "wattsAtFull": 8,
+    "estimatedLumens": 510,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 80800,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "reset": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     228.32609352306088,
+     432.980986887324
+    ],
+    [
+     146.41777888162306,
+     326.6238127985144
+    ],
+    [
+     237.14364643157577,
+     202.77254058851332
+    ],
+    [
+     144.80162035671123,
+     126.95903330304992
+    ],
+    [
+     194.63118604744656,
+     65.20308316149357
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  }
+ },
+ {
+  "w": 375,
+  "sw": true,
+  "start": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [],
+   "dims": [],
+   "calls": 0
+  },
+  "dims": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     66.21357694116084,
+     166.02390353230683
+    ],
+    [
+     326.90445229779453,
+     166.02390353230683
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "clay": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥728",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     51.65920617410012,
+     154.91957195618363
+    ],
+    [
+     343.6329865735299,
+     154.91957195618363
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "off": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥776",
+   "lumens": "估算 0 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "0%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     51.65920617410012,
+     154.91957195618363
+    ],
+    [
+     343.6329865735299,
+     154.91957195618363
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "savedOff": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 0,
+    "wattsAtFull": 8,
+    "estimatedLumens": 0,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "before": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.9518692170186,
+     414.2930240065392
+    ],
+    [
+     150.8194454300206,
+     319.331261427245
+    ],
+    [
+     231.82468431390694,
+     208.7497683826012
+    ],
+    [
+     149.3764467470636,
+     141.05913687772318
+    ],
+    [
+     193.86713039950584,
+     85.91989567990501
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "turned": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-21°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.3559506915485,
+     417.0529394784821
+    ],
+    [
+     147.8497410553399,
+     317.152398286057
+    ],
+    [
+     234.04478819700026,
+     210.36724581492038
+    ],
+    [
+     145.7976528111413,
+     140.18167264695933
+    ],
+    [
+     194.44386186210374,
+     85.99428967459295
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedOn": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 65,
+    "wattsAtFull": 8,
+    "estimatedLumens": 332,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "full": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥808",
+   "lumens": "估算 510 lm",
+   "variant": "米砂　/　5000 K",
+   "level": "100%",
+   "tag": "H01-S-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     223.9518692170186,
+     414.2930240065392
+    ],
+    [
+     150.8194454300206,
+     319.331261427245
+    ],
+    [
+     231.82468431390694,
+     208.7497683826012
+    ],
+    [
+     149.3764467470636,
+     141.05913687772318
+    ],
+    [
+     193.86713039950584,
+     85.91989567990501
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedFull": {
+   "nm": "H01-S-P.json",
+   "values": {
+    "code": "H01-S-P",
+    "finish": "米砂",
+    "kelvin": 5000,
+    "brightness": 100,
+    "wattsAtFull": 8,
+    "estimatedLumens": 510,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 80800,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "reset": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.12×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 375,
+   "overflow": false,
+   "imgs": [
+    [
+     228.32609352306088,
+     432.980986887324
+    ],
+    [
+     146.41777888162306,
+     326.6238127985144
+    ],
+    [
+     237.14364643157577,
+     202.77254058851332
+    ],
+    [
+     144.80162035671123,
+     126.95903330304992
+    ],
+    [
+     194.63118604744656,
+     65.20308316149357
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  }
+ },
+ {
+  "w": 1280,
+  "sw": false,
+  "start": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [],
+   "dims": [],
+   "calls": 0
+  },
+  "dims": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "clay": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥728",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "off": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 0 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "0%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "savedOff": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 0,
+    "wattsAtFull": 8,
+    "estimatedLumens": 0,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "before": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "turned": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-21°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     485.36373911515614,
+     620.6920700832097
+    ],
+    [
+     372.9892630550176,
+     472.0119677616708
+    ],
+    [
+     501.2717355588168,
+     313.08562756048696
+    ],
+    [
+     369.93517859783134,
+     208.62975499410743
+    ],
+    [
+     442.33441941195906,
+     127.98368892976526
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedOn": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 65,
+    "wattsAtFull": 8,
+    "estimatedLumens": 332,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "full": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥808",
+   "lumens": "估算 510 lm",
+   "variant": "米砂　/　5000 K",
+   "level": "100%",
+   "tag": "H01-S-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedFull": {
+   "nm": "H01-S-P.json",
+   "values": {
+    "code": "H01-S-P",
+    "finish": "米砂",
+    "kelvin": 5000,
+    "brightness": 100,
+    "wattsAtFull": 8,
+    "estimatedLumens": 510,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 80800,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "reset": {
+   "engine": "WebGL 2　/　69,456 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  }
+ },
+ {
+  "w": 1280,
+  "sw": true,
+  "start": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [],
+   "dims": [],
+   "calls": 0
+  },
+  "dims": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "clay": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥728",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "off": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 0 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "0%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     244.27995985066963,
+     241.58803577610158
+    ],
+    [
+     647.7620673638148,
+     241.58803577610158
+    ]
+   ],
+   "dims": [
+    "388 mm",
+    "Ø 296 mm"
+   ],
+   "calls": 0
+  },
+  "savedOff": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 0,
+    "wattsAtFull": 8,
+    "estimatedLumens": 0,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "before": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "turned": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-21°　/　15°　·　1.00×",
+   "price": "¥776",
+   "lumens": "估算 332 lm",
+   "variant": "陶土　/　3500 K",
+   "level": "65%",
+   "tag": "H01-T-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     485.36373911515614,
+     620.6920700832097
+    ],
+    [
+     372.9892630550176,
+     472.0119677616708
+    ],
+    [
+     501.2717355588168,
+     313.08562756048696
+    ],
+    [
+     369.93517859783134,
+     208.62975499410743
+    ],
+    [
+     442.33441941195906,
+     127.98368892976526
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedOn": {
+   "nm": "H01-T-P.json",
+   "values": {
+    "code": "H01-T-P",
+    "finish": "陶土",
+    "kelvin": 3500,
+    "brightness": 65,
+    "wattsAtFull": 8,
+    "estimatedLumens": 332,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 77600,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "full": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥808",
+   "lumens": "估算 510 lm",
+   "variant": "米砂　/　5000 K",
+   "level": "100%",
+   "tag": "H01-S-P　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  },
+  "savedFull": {
+   "nm": "H01-S-P.json",
+   "values": {
+    "code": "H01-S-P",
+    "finish": "米砂",
+    "kelvin": 5000,
+    "brightness": 100,
+    "wattsAtFull": 8,
+    "estimatedLumens": 510,
+    "accessory": "软木桌垫",
+    "currency": "CNY",
+    "amountCents": 80800,
+    "dimensionsMm": {
+     "diameter": 296,
+     "height": 388,
+     "baseDiameter": 190
+    }
+   }
+  },
+  "reset": {
+   "engine": "Canvas 2D　/　19,228 个三角面",
+   "offline": true,
+   "view": "-31°　/　15°　·　1.00×",
+   "price": "¥680",
+   "lumens": "估算 332 lm",
+   "variant": "松墨　/　2700 K",
+   "level": "65%",
+   "tag": "H01-M　/　参考总价",
+   "desc": "黄铜空心管，内走线",
+   "width": 1280,
+   "overflow": false,
+   "imgs": [
+    [
+     486.250633483141,
+     616.5845396347323
+    ],
+    [
+     377.40901839389784,
+     475.254728921017
+    ],
+    [
+     497.96759657655684,
+     310.6783662256681
+    ],
+    [
+     375.2614305102783,
+     209.93566855629888
+    ],
+    [
+     441.4760807898896,
+     127.87296974235858
+    ]
+   ],
+   "dims": [],
+   "calls": 0
+  }
+ }
+]

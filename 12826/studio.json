@@ -1,0 +1,32 @@
+{
+ "code":"H01",
+ "name":"环汀",
+ "baseRadius":95,
+ "shadeRadius":148,
+ "height":388,
+ "axis":24,
+ "stemX":-60,
+ "stemRadius":7,
+ "bendRadius":84,
+ "arcStart":195,
+ "baseTop":22,
+ "shadeLip":305,
+ "crownY":380,
+ "nominalW":8,
+ "nominalLm":510,
+ "finishes":[
+   {"id":"M","name":"松墨","color":"#28584d","baseCents":68000},
+   {"id":"T","name":"陶土","color":"#bb5338","baseCents":72800},
+   {"id":"S","name":"米砂","color":"#e1ceac","baseCents":76000}
+ ],
+ "kelvin":[2700,3500,5000],
+ "glow":["#ffb05b","#ffd794","#fff6df"],
+ "option":{"id":"P","name":"软木桌垫","cents":4800},
+ "parts":[
+   {"name":"压铸底盘","desc":"硅胶防滑足，黄铜调光轮","raise":0,"anchor":[66,16,36]},
+   {"name":"偏轴弯管","desc":"黄铜空心管，内走线","raise":38,"anchor":[-60,168,0]},
+   {"name":"发光模组","desc":"乳白扩散面，环形铝散热片","raise":88,"anchor":[89,295,18]},
+   {"name":"旋压灯罩","desc":"铝制外壳，内壁暖白漫反射","raise":156,"anchor":[-61,350,4]},
+   {"name":"锁紧顶钮","desc":"滚花黄铜，沿灯轴锁紧","raise":204,"anchor":[24,385,0]}
+ ]
+}

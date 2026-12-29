@@ -1,0 +1,16 @@
+{
+  "code": "H01-S-P",
+  "finish": "米砂",
+  "kelvin": 5000,
+  "brightness": 100,
+  "wattsAtFull": 8,
+  "estimatedLumens": 510,
+  "accessory": "软木桌垫",
+  "currency": "CNY",
+  "amountCents": 80800,
+  "dimensionsMm": {
+    "diameter": 296,
+    "height": 388,
+    "baseDiameter": 190
+  }
+}
